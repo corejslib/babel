@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.6.5 (2026-11-28)
+
+**Other changes**:
+
+- build(deps): add babel-plugin-polyfill-corejs3 dependency (● [630c59d](https://github.com/corejslib/babel/commit/630c59d); 👬 zdm)
+
+Compare with the previous release: [v1.6.4...v1.6.5](https://github.com/corejslib/babel/compare/v1.6.4...v1.6.5)
+
 ### v1.6.4 (2026-08-04)
 
 **Other changes:**

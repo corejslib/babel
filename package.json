@@ -1,6 +1,6 @@
 {
     "name": "@corejslib/babel",
-    "version": "1.6.4",
+    "version": "1.6.5",
     "description": "Babel bundle",
     "keywords": [
         "babel"
