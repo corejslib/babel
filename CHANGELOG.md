@@ -1,5 +1,13 @@
 # Changelog
 
+### v1.7.0 (2026-12-27)
+
+**New features**:
+
+- \[MINOR] feat: add option to disable core-js polyfills (● [01c1af8](https://github.com/corejslib/babel/commit/01c1af8); 👬 zdm)
+
+Compare with the previous release: [v1.6.5...v1.7.0](https://github.com/corejslib/babel/compare/v1.6.5...v1.7.0)
+
 ### v1.6.5 (2026-11-28)
 
 **Other changes**:
